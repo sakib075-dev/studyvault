@@ -1,0 +1,6 @@
+@import "tailwindcss";
+:root { --bg:#0a1228; --panel:#111c3a; --line:#22315c; --text:#e8eeff; --muted:#93a3c9; --accent:#2f7bff; color-scheme:dark; }
+:root[data-theme="light"] { --bg:#f3f6fd; --panel:#fff; --line:#d8e0f2; --text:#0f1a36; --muted:#566588; --accent:#1763e6; color-scheme:light; }
+body { background:var(--bg); color:var(--text); font-family:"Segoe UI",Roboto,"Noto Sans Bengali","Nirmala UI",system-ui,sans-serif; transition:background .2s,color .2s; }
+.panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:1.25rem; }
+button:focus-visible, a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
